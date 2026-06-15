@@ -1,0 +1,6 @@
+# macOS
+.DS_Store
+
+# 测试产物
+.playwright-mcp/
+*.log
